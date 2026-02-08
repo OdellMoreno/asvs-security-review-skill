@@ -34,6 +34,13 @@ Example focused prompt:
 Use $asvs-security-review to review only auth/session/API code at L2.
 Return high-risk findings first.
 ```
+## Example Prompt
+<img width="778" height="194" alt="Screenshot 2026-02-07 at 8 53 23 PM" src="https://github.com/user-attachments/assets/c0d817e4-96c0-4c92-baeb-a1a51b1c2a41" />
+
+## Sample Output
+<img width="762" height="466" alt="Screenshot 2026-02-07 at 8 53 56 PM" src="https://github.com/user-attachments/assets/5d28e38c-6111-4fcc-8969-c463a7072cbd" />
+
+
 
 ## Optional Helper Script
 
