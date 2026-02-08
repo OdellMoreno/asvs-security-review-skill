@@ -1,0 +1,4 @@
+interface:
+  display_name: "ASVS Security Review"
+  short_description: "ASVS 5.0 code review with control-to-evidence mapping."
+  default_prompt: "Review this codebase for security issues using OWASP ASVS 5.0, and map each finding to specific ASVS requirement IDs with remediation guidance."
